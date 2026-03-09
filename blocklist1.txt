@@ -1,16 +1,26 @@
-# Title: Custom App Blocklist - Combined
-# Description: Blocks websites and services used by ShareChat and Moj based on PCAP data.
+# Title: Custom App Blocklist - Indian Short Video & Cringe Content
+# Description: Blocks major Indian short video apps (ShareChat, Moj, Josh, MX TakaTak, Chingari, Roposo, Hipi).
 # Homepage: https://github.com/hagezi/dns-blocklists
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Issues: https://github.com/hagezi/dns-blocklists/issues
-# Disclaimer: This blocklist is generated from PCAP data. Use at your own risk.
+# Disclaimer: This blocklist is generated from PCAP data and market research. Use at your own risk.
 # Expires: 1 day
-# Last modified: 09 Mar 2026 12:48 UTC
-# Version: 2026.0309.1248.33
+# Last modified: 09 Mar 2026 13:05 UTC
+# Version: 2026.0309.1305.42
 # Syntax: Domains (without subdomains)
-# Number of entries: 41
+# Number of entries: 52
 #
+
+# --- Main App Wildcards ---
 sharechat.com
+mojapp.in
+mxtakatak.com
+joshtalks.com
+chingari.io
+roposo.com
+hipi.co.in
+
+# --- ShareTrash & Moj ---
 api.snapkit.com
 apis.sharechat.com
 cdn-im.sharechat.com
@@ -46,6 +56,12 @@ sc-events.sharechat.com
 sc-shortlinks.sharechat.com
 sdk.snapkit.com
 static.sharechat.com
-time.google.com
 v.sharechat.com
 v.snapchat.com
+
+# --- Additional Known App Endpoints ---
+api.chingari.io
+cdn.chingari.io
+api.roposo.com
+analytics.roposo.com
+api.hipi.co.in
