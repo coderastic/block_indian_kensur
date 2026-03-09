@@ -1,0 +1,51 @@
+# Title: Custom App Blocklist - Combined
+# Description: Blocks websites and services used by ShareChat and Moj based on PCAP data.
+# Homepage: https://github.com/hagezi/dns-blocklists
+# License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+# Issues: https://github.com/hagezi/dns-blocklists/issues
+# Disclaimer: This blocklist is generated from PCAP data. Use at your own risk.
+# Expires: 1 day
+# Last modified: 09 Mar 2026 12:48 UTC
+# Version: 2026.0309.1248.33
+# Syntax: Domains (without subdomains)
+# Number of entries: 41
+#
+sharechat.com
+api.snapkit.com
+apis.sharechat.com
+cdn-im.sharechat.com
+cdn-img.sharechat.com
+cdn-moj-o.sharechat.com
+cdn-sc-g.sharechat.com
+cdn.sharechat.com
+cdn4.sharechat.com
+chat-apis.sharechat.com
+clouderrorreporting.googleapis.com
+eznsrf-attr.appsflyersdk.com
+eznsrf-cdn-settings.appsflyersdk.com
+eznsrf-collect.appsflyersdk.com
+eznsrf-onelink.appsflyersdk.com
+eznsrf-register.appsflyersdk.com
+firebase-settings.crashlytics.com
+firebaseinstallations.googleapis.com
+firebaselogging-pa.googleapis.com
+firebasestorage.googleapis.com
+googleads.g.doubleclick.net
+graph.facebook.com
+location.sharechat.com
+moj-api.sharechat.com
+moj-apis.sharechat.com
+moj-events-apis.sharechat.com
+ops.sharechat.com
+qkq7fk.attr.appsflyersdk.com
+qkq7fk.cdn-settings.appsflyersdk.com
+qkq7fk.collect.appsflyersdk.com
+qkq7fk.onelink.appsflyersdk.com
+qkq7fk.register.appsflyersdk.com
+sc-events.sharechat.com
+sc-shortlinks.sharechat.com
+sdk.snapkit.com
+static.sharechat.com
+time.google.com
+v.sharechat.com
+v.snapchat.com
