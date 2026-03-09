@@ -1,32 +1,34 @@
-# Title: Custom App Blocklist - Indian Short Video & Cringe Content
-# Description: Blocks major Indian short video apps (ShareChat, Moj, Josh, MX TakaTak, Chingari, Roposo, Hipi).
+# Title: The Ultimate Kensur & Short Video Blocklist (India)
+# Description: Blocks Mohalla Tech (ShareChat, Moj, TakaTak), Josh, Chingari, Roposo, and Hipi.
 # Homepage: https://github.com/hagezi/dns-blocklists
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
-# Issues: https://github.com/hagezi/dns-blocklists/issues
-# Disclaimer: This blocklist is generated from PCAP data and market research. Use at your own risk.
 # Expires: 1 day
-# Last modified: 09 Mar 2026 13:05 UTC
-# Version: 2026.0309.1305.42
+# Last modified: 09 Mar 2026 13:14 UTC
+# Version: 2026.0309.1314.15
 # Syntax: Domains (without subdomains)
-# Number of entries: 52
+# Number of entries: 54
 #
 
-# --- Main App Wildcards ---
+# --- Main Entities (Wildcards) ---
 sharechat.com
 mojapp.in
 mxtakatak.com
 joshtalks.com
+dailyhunt.in
 chingari.io
 roposo.com
+glance.com
 hipi.co.in
 
-# --- ShareTrash & Moj ---
+# --- ShareTrash / Moj / TakaTak Endpoints ---
 api.snapkit.com
 apis.sharechat.com
 cdn-im.sharechat.com
 cdn-img.sharechat.com
+cdn-moj-g.sharechat.com
 cdn-moj-o.sharechat.com
 cdn-sc-g.sharechat.com
+cdn-stag.sharechat.com
 cdn.sharechat.com
 cdn4.sharechat.com
 chat-apis.sharechat.com
@@ -59,9 +61,10 @@ static.sharechat.com
 v.sharechat.com
 v.snapchat.com
 
-# --- Additional Known App Endpoints ---
+# --- Other Identified Kensur Endpoints ---
 api.chingari.io
 cdn.chingari.io
 api.roposo.com
 analytics.roposo.com
 api.hipi.co.in
+api.joshtalks.com
